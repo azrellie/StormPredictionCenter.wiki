@@ -41,6 +41,9 @@ static void Main(string[] args)
 {
     spc.events.enableEvents();
     spc.events.watchIssued += Events_watchIssued;
+    string? cmd = Console.ReadLine();
+    if (cmd == "exit")
+        Environment.Exit(0);
 }
 
 static void Events_watchIssued(object sender, StormPredictionCenterWatch watch, StormPredictionCenterWatchBox watchBox)
