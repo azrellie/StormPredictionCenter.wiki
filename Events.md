@@ -57,4 +57,4 @@ static void Events_watchIssued(object sender, StormPredictionCenterWatch watch, 
 }
 ```
 
-###### As of 1.0.6, this yet remains to be tested and verified it works.
+###### As of 1.0.6-a, this yet remains to be tested and verified it works.
