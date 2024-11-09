@@ -48,10 +48,10 @@ static void Main(string[] args)
 
 static void Events_watchIssued(object sender, StormPredictionCenterWatch watch, StormPredictionCenterWatchBox watchBox)
 {
-    Console.WriteLine($"{watch.watchType} {watch.watchNumber} watch has just been issued\ndetails:");
+    Console.WriteLine($"{watch.watchType} {watch.watchNumber} watch has just been issued\n\ndetails:");
     Console.WriteLine(watch.headline);
     Console.WriteLine(watch.description);
-    Console.WriteLine("counties affected:\n");
+    Console.WriteLine("\ncounties affected:");
     foreach (var county in watch.counties)
 	Console.WriteLine(county.name + ", " + county.state);
 }
