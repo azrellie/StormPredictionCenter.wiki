@@ -24,10 +24,13 @@ static void Main(string[] args)
     spc.events.watchIssued += Events_watchIssued;
 }
 
-static void Events_watchIssued(object sender, StormPredictionCenterWatch watch, StormPredictionCenterWatchBox watchBox)
+static void Events_watchIssued(object sender, StormPredictionCenterWatch[] watches, StormPredictionCenterWatchBox[] watchBoxes)
 {
-    Console.WriteLine(watch.watchNumber);
-    Console.WriteLine(watchBox.watchType + " | " + watchBox.watchName);
+    for (int i = 0; i < watches.Length; i++) // or you can use a foreach loop, but this works just as well
+    {
+        StormPredictionCenterWatch w = watches[i];
+        Console.WriteLine(w.ToString());
+    }
 }
 ```
 
