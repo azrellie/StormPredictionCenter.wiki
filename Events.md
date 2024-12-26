@@ -34,7 +34,7 @@ static void Events_watchIssued(object sender, StormPredictionCenterWatch[] watch
 }
 ```
 
-###### As of 1.0.7, only one event exists, with that being `spc.events.watchIssued`. More events will be added in future versions.
+###### As of 1.0.8, only one event exists, with that being `spc.events.watchIssued`. More events will be added in future versions.
 
 ## Example code to display newly issued watches from the SPC/NWS
 ```cs
@@ -60,4 +60,4 @@ static void Events_watchIssued(object sender, StormPredictionCenterWatch watch, 
 }
 ```
 
-###### As of 1.0.7, testing has been done and indeed works, but more testing must be done to ensure no bugs or other issues.
+###### As of 1.0.8, testing has been done and indeed works, but more testing must be done to ensure no bugs or other issues.
